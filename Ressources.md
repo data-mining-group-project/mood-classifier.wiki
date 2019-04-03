@@ -2,6 +2,7 @@
 
 * Data cleaning
   * Correlation matrix
+    * [How to create a correlation matrix in R](https://www.displayr.com/how-to-create-a-correlation-matrix-in-r/)
     * Package [corrplot](https://cran.r-project.org/web/packages/corrplot/vignettes/corrplot-intro.html)
     * [Significance test](http://www.opentextbooks.org.hk/ditatopic/9498)
 
