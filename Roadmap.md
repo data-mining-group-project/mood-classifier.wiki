@@ -35,7 +35,7 @@
 * Clean the data 
   * Cleaning can mean:
     * making a dataset with only the data (features) that will be needed
-    * check correlation between variables to eventually get rid of correlated ones
+    * check correlation between variables to eventually get rid of correlated ones ([Significance test?](http://www.opentextbooks.org.hk/ditatopic/9498))
     * scaling the data so they can be usable in the algorithms that we will decide to use
 
 * Tag each song with category
