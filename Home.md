@@ -1,6 +1,8 @@
-Welcome to the mood-classifier wiki!
+### Welcome to the mood-classifier wiki!
 
 [[Glossary]]
+
 [[Ressources]]
+
 [[Roadmap]]
 
