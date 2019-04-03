@@ -1,9 +1,10 @@
 
 # Mood classifier for songs based on spotify classification of playlists
 
+## This is the roadmap of the project
+### Bullet points represent "issues" that we can open and work on
 
 * Create work, planning, tasking, versioning and sharing environment (git/github)
-
 
 * Decide categories (moods)
 
@@ -11,14 +12,11 @@
   * collect their ID (manually?)
   * assign category label to playlists (for example in a excel sheet, one column ID, one column label)
 
-
 * Get training data
   * import labelled playlists in R (get_playlist…)
   * get features for each song
 
-
 * Decide what variable (features) to use (issue 4)
-
 
 * Variable 
   * danceability	
@@ -46,11 +44,8 @@
 * Apply chosen classifier (naive bayse, neural network, …)
   * Choosing classifier: https://www.dezyre.com/article/top-10-machine-learning-algorithms/202
 
+* Test (validation)
+  * Confusion matrix
 
-
-
-Test (validation)
-
-
-Comparing the performance of each algorithm with a confusion matrix
+* Comparing the performance of each algorithm with a confusion matrix
 
