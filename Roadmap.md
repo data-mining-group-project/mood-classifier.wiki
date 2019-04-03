@@ -35,9 +35,10 @@
   * duration_ms
 
 * Clean the data 
-  * cleaning:
-    * removing character type variables
-    * check correlation between variables to get rid of correlated ones
+  * Cleaning can mean:
+    * making a dataset with only the data (features) that will be needed
+    * check correlation between variables to eventually get rid of correlated ones
+    * scaling the data so they can be usable in the algorithms that we will decide to use
 
 * Tag each song with category
 
