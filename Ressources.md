@@ -9,4 +9,4 @@
 * Algorithms
   * Decision trees
     * [Datacamp blog post about decision trees in R](https://github.com/data-mining-group-project/mood-classifier/issues/4#issuecomment-479695849)
-    * [Medium article (16 minutes read) about decision trees in R](https://medium.com/analytics-vidhya/a-guide-to-machine-learning-in-r-for-beginners-decision-trees-c24dfd490abb)
+    * [Medium article (16 minutes read) about decision trees in R](https://medium.com/analytics-vidhya/a-guide-to-machine-learning-in-r-for-beginners-decision-trees-c24dfd490abb) - Example of a **regression** tree
