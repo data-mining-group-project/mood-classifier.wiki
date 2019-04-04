@@ -36,7 +36,7 @@
   * Cleaning can mean:
     * making a dataset with only the data (features) that will be needed
     * check correlation between variables to eventually get rid of correlated ones ([Significance test?](http://www.opentextbooks.org.hk/ditatopic/9498))
-    * scaling the data so they can be usable in the algorithms that we will decide to use
+    * scaling the data so they can be usable in the algorithms that we will decide to use ([Why scaling data?](https://towardsdatascience.com/scale-standardize-or-normalize-with-scikit-learn-6ccc7d176a02) Medium.com, 7 mins read)
 
 * Tag each song with category
 
