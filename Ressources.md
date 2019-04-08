@@ -6,6 +6,7 @@
     * Package [corrplot](https://cran.r-project.org/web/packages/corrplot/vignettes/corrplot-intro.html)
     * [Significance test](http://www.opentextbooks.org.hk/ditatopic/9498)
     * [Determine highly correlated variables](https://rdrr.io/cran/caret/man/findCorrelation.html)
+    * [Is correlation of predictor an issue in Random Forest?](https://stats.stackexchange.com/questions/141619/wont-highly-correlated-variables-in-random-forest-distort-accuracy-and-feature)
   * Scaling
     * [Scaling is not necessary with Logistic Regression](https://stats.stackexchange.com/questions/48360/is-standardization-needed-before-fitting-logistic-regression)
 
