@@ -8,8 +8,8 @@
 
 **Algorithm**: A set of steps that are passed into a model for calculation or processing
 
-### Classification VS. Prediction
-**[Classification](https://stackoverflow.com/questions/29655120/what-is-the-difference-between-classification-and-prediction)**: is about determining a (categorial) class (or label) for an element in a dataset. 
+### [Classification VS. Prediction](https://stackoverflow.com/questions/29655120/what-is-the-difference-between-classification-and-prediction)
+**Classification**: is about determining a (categorial) class (or label) for an element in a dataset. 
 
 **Prediction**: is about predicting a missing element of a dataset
 
