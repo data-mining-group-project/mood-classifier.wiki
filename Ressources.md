@@ -6,6 +6,8 @@
     * Package [corrplot](https://cran.r-project.org/web/packages/corrplot/vignettes/corrplot-intro.html)
     * [Significance test](http://www.opentextbooks.org.hk/ditatopic/9498)
     * [Determine highly correlated variables](https://rdrr.io/cran/caret/man/findCorrelation.html)
+  * Scaling
+    * [Scaling is not necessary with Logistic Regression](https://stats.stackexchange.com/questions/48360/is-standardization-needed-before-fitting-logistic-regression)
 
 * Algorithms
   * Decision trees
