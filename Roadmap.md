@@ -1,5 +1,5 @@
 
-# Mood classifier for songs based on spotify classification of playlists
+# Mood classifier for songs based on spotify playlists labelled by users
 
 ## This is the roadmap of the project
 ### Bullet points represent "issues" that we can open and work on
