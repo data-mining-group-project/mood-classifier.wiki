@@ -11,6 +11,13 @@
     * [Scaling is not necessary with Logistic Regression](https://stats.stackexchange.com/questions/48360/is-standardization-needed-before-fitting-logistic-regression)
 
 * Algorithms
-  * Decision trees
+  * Decision trees / Random Forest
     * [Datacamp blog post about decision trees in R](https://github.com/data-mining-group-project/mood-classifier/issues/4#issuecomment-479695849)
+    * [Datacamp tutorial DT in R] (https://www.datacamp.com/community/tutorials/decision-trees-R)
+    * [ Towards Data Science - The Random Forest Algorithm] (https://towardsdatascience.com/the-random-forest-algorithm-d457d499ffcd)
+* [ Towards Data Science - Why Random Forest is My Favorite Machine Learning Model](https://towardsdatascience.com/why-random-forest-is-my-favorite-machine-learning-model-b97651fa3706)
+ 
+    
+
+
     * [Medium article (16 minutes read) about decision trees in R](https://medium.com/analytics-vidhya/a-guide-to-machine-learning-in-r-for-beginners-decision-trees-c24dfd490abb) - Example of a **regression** tree
